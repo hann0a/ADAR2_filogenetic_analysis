@@ -1,0 +1,38 @@
+name: adar2
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+
+  # --- Sequences and searching ---
+  - blast            # blastp, tblastn, makeblastdb (BLAST+)
+  - miniprot         # protein-to-genome mapping (Nautilus, Euprymna)
+  - seqkit           # fast FASTA operations (counting, renaming headers)
+  - biopython        # FASTA parsing, NJ trees, conservation analysis
+
+  # --- Alignment and phylogenetic trees ---
+  - mafft            # MSA
+  - trimal           # alignment trimming
+  - iqtree           # ModelFinder, ML, bootstrap, --ancestral (check binary name, see README)
+
+  # --- Analysis and visualization ---
+  - dendropy         # Robinson-Foulds distance, topology comparison
+  - pandas
+  - numpy
+  - matplotlib
+  - jupyterlab
+
+  # --- Structures (additional analyses) ---
+  - pymol-open-source  # structure superposition, RMSD
+
+  # --- Optional: tree visualization in R (uncomment if you prefer ggtree over iTOL) ---
+  # - r-base
+  # - r-ape
+  # - r-tidyverse
+  # - bioconductor-ggtree
+  # - bioconductor-treeio
+
+  # --- Optional: alignment viewer (or use AliView/Jalview from their websites) ---
+  # - jalview
