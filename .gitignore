@@ -49,6 +49,11 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
+#system files
+.DS_Store
+
+.idea/
+
 # compiled code 
 src/*.o
 src/*.so
