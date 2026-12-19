@@ -1,0 +1,75 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    LAPTOP-F36IN10N (AVX2, FMA3, 9 GB RAM)
+Command: iqtree3 -s align/alignment_2_trim.fasta -m Q.INSECT+G4 -te tree/tree_ufbs/adar2_clean.tre --ancestral -seed 12345 -T AUTO -redo --prefix tree/tree_ufbs/ancestral
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 14:24:53 2026
+Kernel:  AVX+FMA - auto-detect threads (10 CPU cores detected)
+
+Reading alignment file align/alignment_2_trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.00146413 secs using 12.43% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00259709 secs using 934.9% CPU
+Alignment has 12 sequences with 623 columns, 479 distinct patterns
+277 parsimony-informative, 163 singleton sites, 183 constant sites
+                                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00058794 secs using 1043% CPU
+   1  Octopus_bimaculoides_XP_089209378.1      44.46%    passed     44.00%
+   2  Octopus_sinensis_XP_029637250.1           0.00%    passed     99.94%
+   3  Doryteuthis_opalescens_ACO52474.1         0.00%    passed     99.96%
+   4  Acanthosepion_pharaonis_CAE1178141.1     48.64%    passed     32.81%
+   5  Nautilus_pompilius_JACATO010000128        1.12%    passed     99.77%
+   6  Haliotis_rufescens_XP_048238058.1         0.00%    passed     99.83%
+   7  Lottia_gigantea_XP_009062483.1            0.96%    passed     99.99%
+   8  Biomphalaria_glabrata_XP_055860200.1      0.32%    passed     99.51%
+   9  Crassostrea_gigas_XP_011424767.3          0.32%    passed     99.98%
+  10  Mizuhopecten_yessoensis_XP_021373923.1    0.80%    passed     98.97%
+  11  Drosophila_melanogaster_NP_001284791.1    2.25%    passed     95.30%
+  12  Homo_sapiens_ADARB1_P78563                0.32%    passed     65.02%
+****  TOTAL                                     8.27%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading input tree file tree/tree_ufbs/adar2_clean.tre ...
+
+NOTE: 3 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 10 CPU cores
+Increase to 10 rounds for branch lengths
+91 trees examined
+Threads: 1 / Time: 10.083 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -9143
+Threads: 2 / Time: 5.392 sec / Speedup: 1.870 / Efficiency: 94% / LogL: -9143
+Threads: 3 / Time: 5.143 sec / Speedup: 1.961 / Efficiency: 65% / LogL: -9143
+Threads: 4 / Time: 3.806 sec / Speedup: 2.649 / Efficiency: 66% / LogL: -9143
+Threads: 5 / Time: 3.247 sec / Speedup: 3.105 / Efficiency: 62% / LogL: -9143
+Threads: 6 / Time: 2.959 sec / Speedup: 3.408 / Efficiency: 57% / LogL: -9143
+Threads: 7 / Time: 2.642 sec / Speedup: 3.817 / Efficiency: 55% / LogL: -9143
+Threads: 8 / Time: 2.506 sec / Speedup: 4.023 / Efficiency: 50% / LogL: -9143
+Threads: 9 / Time: 2.454 sec / Speedup: 4.109 / Efficiency: 46% / LogL: -9143
+Determining AUTO threadcount: done in 38.2499 secs using 383.9% CPU
+BEST NUMBER OF THREADS: 8
+
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -8596.387
+2. Current log-likelihood: -8567.682
+3. Current log-likelihood: -8566.201
+Optimal log-likelihood: -8566.193
+Gamma shape alpha: 0.569
+Parameters optimization took 3 rounds (0.059 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -8566.193
+Ancestral state probabilities printed to tree/tree_ufbs/ancestral.state
+Total tree length: 4.738
+
+Total number of iterations: 0
+CPU time used for tree search: 0.001 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 162.184 sec (0h:2m:42s)
+Total wall-clock time used: 43.615 sec (0h:0m:43s)
+
+Analysis results written to: 
+  IQ-TREE report:                tree/tree_ufbs/ancestral.iqtree
+  Maximum-likelihood tree:       tree/tree_ufbs/ancestral.treefile
+  Ancestral state:               tree/tree_ufbs/ancestral.state
+  Screen log file:               tree/tree_ufbs/ancestral.log
+
+Date and Time: Fri Dec 18 14:25:37 2026
