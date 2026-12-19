@@ -1,0 +1,153 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    LAPTOP-F36IN10N (AVX2, FMA3, 9 GB RAM)
+Command: iqtree3 -s align/alignment_2_trim.fasta -m LG+I+G4 -B 1000 -alrt 1000 -o Homo_sapiens_ADARB1_P78563 -seed 12345 -T AUTO -redo --prefix tree/models/adar2_LG_I_G4
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 19 21:42:04 2026
+Kernel:  AVX+FMA - auto-detect threads (10 CPU cores detected)
+
+Reading alignment file align/alignment_2_trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.001019 secs using 37.78% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000568867 secs using 992.3% CPU
+Alignment has 12 sequences with 623 columns, 479 distinct patterns
+277 parsimony-informative, 163 singleton sites, 183 constant sites
+                                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.69413e-05 secs using 478.8% CPU
+   1  Octopus_bimaculoides_XP_089209378.1      44.46%    passed     44.00%
+   2  Octopus_sinensis_XP_029637250.1           0.00%    passed     99.94%
+   3  Doryteuthis_opalescens_ACO52474.1         0.00%    passed     99.96%
+   4  Acanthosepion_pharaonis_CAE1178141.1     48.64%    passed     32.81%
+   5  Nautilus_pompilius_JACATO010000128        1.12%    passed     99.77%
+   6  Haliotis_rufescens_XP_048238058.1         0.00%    passed     99.83%
+   7  Lottia_gigantea_XP_009062483.1            0.96%    passed     99.99%
+   8  Biomphalaria_glabrata_XP_055860200.1      0.32%    passed     99.51%
+   9  Crassostrea_gigas_XP_011424767.3          0.32%    passed     99.98%
+  10  Mizuhopecten_yessoensis_XP_021373923.1    0.80%    passed     98.97%
+  11  Drosophila_melanogaster_NP_001284791.1    2.25%    passed     95.30%
+  12  Homo_sapiens_ADARB1_P78563                0.32%    passed     65.02%
+****  TOTAL                                     8.27%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 0.00128293 secs using 902.9% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 5 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 10 CPU cores
+Increase to 10 rounds for branch lengths
+118 trees examined
+Threads: 1 / Time: 10.015 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -9117
+Threads: 2 / Time: 6.896 sec / Speedup: 1.452 / Efficiency: 73% / LogL: -9117
+Threads: 3 / Time: 4.663 sec / Speedup: 2.148 / Efficiency: 72% / LogL: -9117
+Threads: 4 / Time: 4.064 sec / Speedup: 2.465 / Efficiency: 62% / LogL: -9117
+Threads: 5 / Time: 4.005 sec / Speedup: 2.501 / Efficiency: 50% / LogL: -9117
+Threads: 6 / Time: 3.910 sec / Speedup: 2.561 / Efficiency: 43% / LogL: -9117
+Determining AUTO threadcount: done in 33.5631 secs using 293.8% CPU
+BEST NUMBER OF THREADS: 4
+
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 1.000 / Estimate: 0.000, 0.580 / LogL: -8621.174
+Init pinv, alpha: 0.033, 1.000 / Estimate: 0.034, 0.633 / LogL: -8620.510
+Init pinv, alpha: 0.065, 1.000 / Estimate: 0.068, 0.693 / LogL: -8619.962
+Init pinv, alpha: 0.098, 1.000 / Estimate: 0.098, 0.761 / LogL: -8619.598
+Init pinv, alpha: 0.131, 1.000 / Estimate: 0.126, 0.832 / LogL: -8619.473
+Init pinv, alpha: 0.163, 1.000 / Estimate: 0.148, 0.901 / LogL: -8619.591
+Init pinv, alpha: 0.196, 1.000 / Estimate: 0.160, 0.941 / LogL: -8619.773
+Init pinv, alpha: 0.228, 1.000 / Estimate: 0.159, 0.940 / LogL: -8619.769
+Init pinv, alpha: 0.261, 1.000 / Estimate: 0.159, 0.938 / LogL: -8619.761
+Init pinv, alpha: 0.294, 1.000 / Estimate: 0.157, 0.932 / LogL: -8619.731
+Optimal pinv,alpha: 0.126, 0.832 / LogL: -8619.473
+
+Parameters optimization took 1.048 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00288415 secs using 402.4% CPU
+Computing ML distances took 0.004201 sec (of wall-clock time) 0.015769 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.10216e-05 secs using 540.9% CPU
+Constructing RapidNJ tree: done in 0.000153065 secs using 126.1% CPU
+Computing RapidNJ tree took 0.002008 sec (of wall-clock time) 0.007028 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -8820.928
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.102 second
+Computing log-likelihood of 97 initial trees ... 0.480 seconds
+Current best score: -8615.056
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -8604.938
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -8604.703
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -8604.255
+Iteration 10 / LogL: -8604.609 / Time: 0h:0m:36s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 14: -8603.052
+Iteration 20 / LogL: -8604.491 / Time: 0h:0m:37s
+Finish initializing candidate tree set (10)
+Current best tree score: -8603.052 / CPU time: 2.555
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -8604.265 / Time: 0h:0m:37s (0h:1m:49s left)
+Iteration 40 / LogL: -8604.260 / Time: 0h:0m:38s (0h:1m:13s left)
+Iteration 50 / LogL: -8604.597 / Time: 0h:0m:39s (0h:0m:51s left)
+Log-likelihood cutoff on original alignment: -8633.161
+Iteration 60 / LogL: -8603.076 / Time: 0h:0m:40s (0h:0m:37s left)
+Iteration 70 / LogL: -8603.083 / Time: 0h:0m:41s (0h:0m:26s left)
+Iteration 80 / LogL: -8603.057 / Time: 0h:0m:41s (0h:0m:17s left)
+Iteration 90 / LogL: -8603.053 / Time: 0h:0m:42s (0h:0m:11s left)
+Iteration 100 / LogL: -8604.273 / Time: 0h:0m:42s (0h:0m:6s left)
+Log-likelihood cutoff on original alignment: -8633.161
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+Iteration 110 / LogL: -8604.274 / Time: 0h:0m:43s (0h:0m:36s left)
+TREE SEARCH COMPLETED AFTER 115 ITERATIONS / Time: 0h:0m:44s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -8603.052
+Optimal log-likelihood: -8603.051
+Proportion of invariable sites: 0.123
+Gamma shape alpha: 0.823
+Parameters optimization took 1 rounds (0.019 sec)
+BEST SCORE FOUND : -8603.051
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.048 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file tree/models/adar2_LG_I_G4.splits.nex
+Total tree length: 4.717
+
+Total number of iterations: 115
+CPU time used for tree search: 37.271 sec (0h:0m:37s)
+Wall-clock time used for tree search: 9.327 sec (0h:0m:9s)
+Total CPU time used: 141.819 sec (0h:2m:21s)
+Total wall-clock time used: 44.238 sec (0h:0m:44s)
+
+Computing bootstrap consensus tree...
+Reading input file tree/models/adar2_LG_I_G4.splits.nex...
+12 taxa and 92 splits.
+Consensus tree written to tree/models/adar2_LG_I_G4.contree
+Reading input trees file tree/models/adar2_LG_I_G4.contree
+Log-likelihood of consensus tree: -8603.052
+
+Analysis results written to: 
+  IQ-TREE report:                tree/models/adar2_LG_I_G4.iqtree
+  Maximum-likelihood tree:       tree/models/adar2_LG_I_G4.treefile
+  Likelihood distances:          tree/models/adar2_LG_I_G4.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          tree/models/adar2_LG_I_G4.splits.nex
+  Consensus tree:                tree/models/adar2_LG_I_G4.contree
+  Screen log file:               tree/models/adar2_LG_I_G4.log
+
+Date and Time: Sat Dec 19 21:42:48 2026
