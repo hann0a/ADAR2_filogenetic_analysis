@@ -1,0 +1,161 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: align/alignment_2_trim.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 12 sequences with 623 amino-acid sites
+Number of constant sites: 183 (= 29.374% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 183 (= 29.374% of all sites)
+Number of parsimony informative sites: 277
+Number of distinct site patterns: 479
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+I+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.1231
+Gamma shape alpha: 0.8230
+
+ Category  Relative_rate  Proportion
+  0         0              0.1231
+  1         0.1145         0.2192
+  2         0.4746         0.2192
+  3         1.0983         0.2192
+  4         2.8740         0.2192
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8603.0514 (s.e. 217.5297)
+Unconstrained log-likelihood (without tree): -3693.9129
+Number of free parameters (#branches + #model parameters): 23
+Akaike information criterion (AIC) score: 17252.1029
+Corrected Akaike information criterion (AICc) score: 17253.9460
+Bayesian information criterion (BIC) score: 17354.0975
+
+Total tree length (sum of branch lengths): 4.7171
+Sum of internal branch lengths: 0.7882 (16.7085% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Homo_sapiens_ADARB1_P78563' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+                              +--Octopus_bimaculoides_XP_089209378.1
+                           +--| (99.8/100)
+                           |  +--Octopus_sinensis_XP_029637250.1
+                     +-----| (100/100)
+                     |     |  +--Doryteuthis_opalescens_ACO52474.1
+                     |     +--| (95.8/98)
+                     |        +--Acanthosepion_pharaonis_CAE1178141.1
+            +--------| (100/100)
+            |        +-----Nautilus_pompilius_JACATO010000128
+         +--| (39.4/20)
+         |  |  +--------Haliotis_rufescens_XP_048238058.1
+         |  +--| (1.5/18)
+         |     +----------------------------------Biomphalaria_glabrata_XP_055860200.1
+      +--| (9.5/15)
+      |  |   +------------Crassostrea_gigas_XP_011424767.3
+      |  +---| (95.2/85)
+      |      +--------------Mizuhopecten_yessoensis_XP_021373923.1
++-----| (86.2/48)
+|     +------------------Lottia_gigantea_XP_009062483.1
+|
++-----------------------------------------------------------Drosophila_melanogaster_NP_001284791.1
+|
++-------------Homo_sapiens_ADARB1_P78563
+
+Tree in newick format:
+
+(((((((Octopus_bimaculoides_XP_089209378.1:0.0163610128,Octopus_sinensis_XP_029637250.1:0.0112081439)99.8/100:0.0641938800,(Doryteuthis_opalescens_ACO52474.1:0.0173927156,Acanthosepion_pharaonis_CAE1178141.1:0.0418471883)95.8/98:0.0361281995)100/100:0.1504662366,Nautilus_pompilius_JACATO010000128:0.1361617767)100/100:0.2167509264,(Haliotis_rufescens_XP_048238058.1:0.2028940013,Biomphalaria_glabrata_XP_055860200.1:0.7910546615)1.5/18:0.0192601756)39.4/20:0.0337788827,(Crassostrea_gigas_XP_011424767.3:0.2927984159,Mizuhopecten_yessoensis_XP_021373923.1:0.3461288739)95.2/85:0.0884799932)9.5/15:0.0413963464,Lottia_gigantea_XP_009062483.1:0.4235163431)86.2/48:0.1376993722,Drosophila_melanogaster_NP_001284791.1:1.3213147998,Homo_sapiens_ADARB1_P78563:0.3282587612);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -8603.051666
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+                              +--Octopus_bimaculoides_XP_089209378.1
+                           +--| (100)
+                           |  +--Octopus_sinensis_XP_029637250.1
+                     +-----| (100)
+                     |     |  +--Doryteuthis_opalescens_ACO52474.1
+                     |     +--| (98)
+                     |        +--Acanthosepion_pharaonis_CAE1178141.1
+            +--------| (100)
+            |        +-----Nautilus_pompilius_JACATO010000128
+         +--| (20)
+         |  |  +--------Haliotis_rufescens_XP_048238058.1
+         |  +--| (18)
+         |     +----------------------------------Biomphalaria_glabrata_XP_055860200.1
+      +--| (15)
+      |  |   +------------Crassostrea_gigas_XP_011424767.3
+      |  +---| (85)
+      |      +--------------Mizuhopecten_yessoensis_XP_021373923.1
++-----| (48)
+|     +------------------Lottia_gigantea_XP_009062483.1
+|
++-----------------------------------------------------------Drosophila_melanogaster_NP_001284791.1
+|
++-------------Homo_sapiens_ADARB1_P78563
+
+
+Consensus tree in newick format: 
+
+(((((((Octopus_bimaculoides_XP_089209378.1:0.0163505531,Octopus_sinensis_XP_029637250.1:0.0112043196)100:0.0641440214,(Doryteuthis_opalescens_ACO52474.1:0.0173803196,Acanthosepion_pharaonis_CAE1178141.1:0.0418040599)98:0.0361009084)100:0.1503770907,Nautilus_pompilius_JACATO010000128:0.1360284952)100:0.2165615592,(Haliotis_rufescens_XP_048238058.1:0.2026549912,Biomphalaria_glabrata_XP_055860200.1:0.7903227919)18:0.0193734418)20:0.0337476968,(Crassostrea_gigas_XP_011424767.3:0.2925917179,Mizuhopecten_yessoensis_XP_021373923.1:0.3459132030)85:0.0884577701)15:0.0414104162,Lottia_gigantea_XP_009062483.1:0.4232377006)48:0.1381857003,Drosophila_melanogaster_NP_001284791.1:1.3205335897,Homo_sapiens_ADARB1_P78563:0.3276462067);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t tree/models/adar2_LG_I_G4.treefile -m "LG+I{0.123082}+G4{0.82296}" --length 623
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s align/alignment_2_trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s align/alignment_2_trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 19 21:42:48 2026
+Total CPU time used: 141.818717 seconds (0h:2m:21s)
+Total wall-clock time used: 44.38749409 seconds (0h:0m:44s)
+
