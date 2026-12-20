@@ -23,6 +23,7 @@ dependencies:
   - numpy
   - matplotlib
   - jupyterlab
+  - scipy
 
   # --- Structures (additional analyses) ---
   - pymol-open-source  # structure superposition, RMSD

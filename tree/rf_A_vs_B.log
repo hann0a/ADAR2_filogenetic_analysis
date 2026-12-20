@@ -1,0 +1,21 @@
+IQ-TREE version 3.1.4 for MacOS ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    MacBook-Air-Hanna-4.local (SSE4.2, 8 GB RAM)
+Command: iqtree3 -rf tree/tree_ufbs/adar2_full.treefile tree/adar2_deam.treefile --prefix tree/rf_A_vs_B
+Seed:    55846 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat Dec 19 12:10:57 2026
+Kernel:  SSE2 - 1 threads (8 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 8 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading tree(s) file tree/adar2_deam.treefile ...
+1 tree(s) loaded (0 rooted and 1 unrooted)
+Reading tree(s) file tree/tree_ufbs/adar2_full.treefile ...
+1 tree(s) loaded (0 rooted and 1 unrooted)
+Computing Robinson-Foulds distances between two sets of trees
+Robinson-Foulds distances printed to tree/rf_A_vs_B.rfdist
+Date and Time: Sat Dec 19 12:10:57 2026
